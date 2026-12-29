@@ -1,16 +1,16 @@
-## Hi there 👋
+## hello I'm Yashwanth A 👋
 
-<!--
-**G-ze6s/G-ze6s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🤖 Aspiring AI Engineer passionate about Artificial Intelligence, Machine Learning, NLP and Generative AI.
 
-Here are some ideas to get you started:
+💻 Interested in building practical AI applications and solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning and exploring:
+- Machine Learning and Deep Learning
+- Natural Language Processing (NLP)
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Data Science and Backend Development
+
+🚀 Working on projects involving Python, Machine Learning, Deep Learning, FastAPI and AI-powered applications.
+
+🎯 Actively seeking opportunities to learn, collaborate and grow as an AI Engineer.
