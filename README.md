@@ -14,3 +14,8 @@
 🚀 Working on projects involving Python, Machine Learning, Deep Learning, FastAPI and AI-powered applications.
 
 🎯 Actively seeking opportunities to learn, collaborate and grow as an AI Engineer.
+
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,mysql" />
+</p>
