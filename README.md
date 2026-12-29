@@ -1,18 +1,33 @@
-# 💫 About Me:
-## hello I'm Yashwanth A 👋<br><br>🤖 Aspiring AI Engineer passionate about Artificial Intelligence, Machine Learning, NLP and Generative AI.<br><br>💻 Interested in building practical AI applications and solving real-world problems through technology.<br><br>🌱 Currently learning and exploring:<br>- Machine Learning and Deep Learning<br>- Natural Language Processing (NLP)<br>- Large Language Models (LLMs)<br>- Retrieval-Augmented Generation (RAG)<br>- Data Science and Backend Development<br><br>🚀 Working on projects involving Python, Machine Learning, Deep Learning, FastAPI and AI-powered applications.<br><br>🎯 Actively seeking opportunities to learn, collaborate and grow as an AI Engineer.<br><br>
+<p>
+  <a href="https://github.com/g-ze6s">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=g-ze6s&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98166240%3Fu%3D9f0e41159e65f8f4536ca6b5c8b159495b5f18d5%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=g-ze6s&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98166240%3Fu%3D9f0e41159e65f8f4536ca6b5c8b159495b5f18d5%26v%3D4&amp;mode=light" alt="g-ze6s — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
+<p>
+  <a href="https://github.com/g-ze6s"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=g-ze6s&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=g-ze6s&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@g-ze6s" height="32"></picture></a>
+  <a href="https://github.com/G-ze6s/ResumeInsight-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=g-ze6s&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=ResumeInsight-AI&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=g-ze6s&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=ResumeInsight-AI&amp;mode=light" alt="ResumeInsight-AI" height="32"></picture></a>
+  <a href="https://github.com/g-ze6s?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=g-ze6s&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=g-ze6s&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/yashwanth-a-911457255/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yash66.pro@gmail.com) 
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=g-ze6s&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=g-ze6s&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=G-ze6s&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=G-ze6s&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=G-ze6s&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<p>
+  <a href="https://github.com/G-ze6s/ResumeInsight-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=g-ze6s&amp;skin=blueprint-cad&amp;i=0&amp;r=ResumeInsight-AI&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=g-ze6s&amp;skin=blueprint-cad&amp;i=0&amp;r=ResumeInsight-AI&amp;mode=light" alt="ResumeInsight-AI" width="49%"></picture></a>&nbsp;<a href="https://github.com/G-ze6s/sentiment-analysis-app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=g-ze6s&amp;skin=blueprint-cad&amp;i=1&amp;r=sentiment-analysis-app&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=g-ze6s&amp;skin=blueprint-cad&amp;i=1&amp;r=sentiment-analysis-app&amp;mode=light" alt="sentiment-analysis-app" width="49%"></picture></a>
+</p>
 
----
-[![](https://komarev.com/ghpvc/?username=G-ze6s&icon=0&color=7)](https://visitcount.itsvg.in)
+<p>
+  <a href="https://github.com/G-ze6s/student-performance-prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=g-ze6s&amp;skin=blueprint-cad&amp;i=2&amp;r=student-performance-prediction&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=g-ze6s&amp;skin=blueprint-cad&amp;i=2&amp;r=student-performance-prediction&amp;mode=light" alt="student-performance-prediction" width="49%"></picture></a>&nbsp;<a href="https://github.com/G-ze6s/aleyx"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=g-ze6s&amp;skin=blueprint-cad&amp;i=3&amp;r=aleyx&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=g-ze6s&amp;skin=blueprint-cad&amp;i=3&amp;r=aleyx&amp;mode=light" alt="aleyx" width="49%"></picture></a>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=g-ze6s&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=g-ze6s&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
+
+<p>
+  <a href="https://github.com/g-ze6s"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=g-ze6s&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=g-ze6s&amp;skin=blueprint-cad&amp;mode=light" alt="g-ze6s's contribution space shooter" width="100%"></picture></a>
+</p>
+
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=g-ze6s">GitSkins</a></sub>
